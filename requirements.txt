@@ -1,0 +1,7 @@
+# Credit-card fraud detection dashboard — runtime dependencies.
+# Versions match the environment this project was built and tested with.
+streamlit>=1.67,<2
+scikit-learn>=1.9,<2
+pandas>=2.3,<3
+numpy>=2.2,<3
+joblib>=1.5,<2

@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Data and trained artifacts (download or generate these locally)
+data/*
+!data/.gitkeep
+artifacts/
+artifacts_demo/
+
+# Streamlit / test output
+.streamlit/secrets.toml
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS noise
+.DS_Store
+Thumbs.db
