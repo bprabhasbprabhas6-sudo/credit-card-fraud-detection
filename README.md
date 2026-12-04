@@ -7,6 +7,22 @@ them into an explainable 0–100 risk score, and serves the result in a Streamli
 dashboard with real-time single-transaction scoring, batch CSV scoring, and
 held-out model performance.
 
+## Screenshots
+
+These captures use the synthetic demo dataset from
+`scripts/generate_demo_data.py`, so the scores and metrics are illustrative
+rather than real model results.
+
+| Single-transaction scoring | Batch CSV scoring |
+| --- | --- |
+| ![Risk assessment for a flagged sample](screenshots/01-score-transaction.png) | ![Batch scoring results](screenshots/05-batch-scoring.png) |
+
+| Model performance | How the score is produced |
+| --- | --- |
+| ![Threshold metrics](screenshots/02-model-performance.png) | ![Model card and architecture](screenshots/04-about.png) |
+
+![Risk-score distribution and precision-recall curve](screenshots/03-risk-charts.png)
+
 ## What it does
 
 - **Supervised learning** — a `HistGradientBoostingClassifier` (also
